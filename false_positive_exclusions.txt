@@ -1,6 +1,6 @@
+APClips
 Airliners
 AniWorld
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
@@ -16,10 +16,11 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,7 +29,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -36,11 +36,12 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
