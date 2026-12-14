@@ -3,6 +3,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -14,12 +16,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -31,6 +31,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
