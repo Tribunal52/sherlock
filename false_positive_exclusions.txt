@@ -3,8 +3,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -20,6 +20,7 @@ LinkedIn
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
