@@ -1,9 +1,11 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
 BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -41,8 +43,10 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
