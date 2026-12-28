@@ -4,14 +4,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
-Championat
 Chatujme.cz
 Codolio
 Cracked Forum
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
 Houzz
 Hubski
@@ -21,6 +20,7 @@ LinkedIn
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 OurDJTalk
@@ -44,7 +44,6 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 mercadolivre
 opennet
